@@ -11,6 +11,8 @@
 
 我也持续关注 LLM、AI Agents 。
 
+现在在学具身智能。
+
 ## 项目
 
 | 项目 | 内容 |
@@ -18,9 +20,5 @@
 | [Synera: Synergy Auto-Arena](https://github.com/luck-lak/Synera--Synergy-Auto-Arena) | C++ / Qt 课程项目：单机自走棋，包含队伍构筑、单位部署和自动战斗。 |
 | [Gomoku Minimax AI](https://github.com/luck-lak/gomoku-minimax-ai) | 五子棋搜索智能体：用 Minimax、Alpha–Beta 剪枝和棋型估值选择落子。 |
 | [CIFAT Tuning](https://github.com/luck-lak/cifar10-cnn-tuning) | 实现深度学习模型，在CIFAR-10数据集上进行训练和评测 |
-| [个人网站](https://github.com/luck-lak/luck-lak.github.io) | 【主要是Agent撰写代码与搭建】大部分使用HTML，CSS，JS等基础技术栈便于理解，Blog部分使用Jekyll构建，代码通过github托管 |
-| [其他](https://github.com/luck-lak?tab=repositories) | 见个人仓库 |
-## 笔记和日常
-
-[个人网站](https://luck-lak.github.io/) · [学习记录](https://luck-lak.github.io/learning-records.html) · [博客](https://luck-lak.github.io/blog/)
+| [其他](https://github.com/luck-lak?tab=repositories) | 见个人仓库 
 
